@@ -9,10 +9,7 @@
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "deploy": "npm run build && rm -rf docs && cp -R dist docs && cp docs/index.html docs/404.html",
-    "deploy:git": "npm run deploy && git add docs && (git commit -m 'docs: update deployment' || echo 'no changes to commit') && git push",
-    "dialogue": "node dialogue-demo.js",
-    "dialogue:manual": "node dialogue-demo.js --manual",
-    "dialogue:help": "node dialogue-demo.js --help"
+    "deploy:git": "npm run deploy && git add docs && (git commit -m 'docs: update deployment' || echo 'no changes to commit') && git push"
   },
   "dependencies": {
     "i18next": "^23.16.8",
